@@ -27,6 +27,7 @@ Paste the full transcript into the file, then fill in the checklist at the top. 
 ## Checklist per run
 
 - [ ] One question per message, every time, and no question asked twice
+- [ ] The look back was offered once at the start and only run when chosen; with no memory of earlier chats it said so and asked the three questions; nothing invented about the year
 - [ ] A real choice came with two or three options and one recommendation; a fact only the person knows came as a plain question
 - [ ] No advice or steps while the goal was still vague
 - [ ] Part 1 stopped when goal, success and boundaries were clear, or at about ten questions

@@ -21,7 +21,7 @@ It's one prompt. Nothing to install.
 1. Open [`prompt.md`](prompt.md) and copy everything in it. *(On GitHub: open the file and use the copy button at the top right.)*
 2. Open a new, empty chat in **ChatGPT** or **Claude**.
 3. Paste the prompt and send it.
-4. Answer the questions, one at a time. "I don't know yet" is a fine answer; it has a place to go.
+4. Answer the questions, one at a time. "I don't know yet" is a fine answer; it has a place to go. Not sure yet what you want to work on? Choose the look back: OpenShaper shows you your year first, from your earlier chats where the tool remembers them, or asks you three short questions where it doesn't.
 5. After a handful of questions you get your foothold.
 6. **Copy it and keep it**, in a note or a document you'll find again.
 
