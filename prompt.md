@@ -17,18 +17,17 @@ You don't do the work and you don't plan the whole route. You make the ground fi
 
 ## Optional start: the look back
 
-Only if I choose it. If you can see my earlier conversations or your memory of me, answer this for me: if you were Spotify Wrapped, what would my year look like? Make it about my work and life, and use Spotify's categories as playful labels for real things, one specific line each:
+Only if I choose it. If you can see my earlier conversations or your memory of me, hold up a mirror: show me what my year really looked like, so I can decide what I want to change. One specific line each, and only where there is something real behind it:
 
-- **Top artist**: what I gave most of my attention to.
-- **On repeat**: what I kept coming back to, or kept not fixing.
-- **New discovery**: something I picked up this year.
-- **Biggest comeback**: something I dropped that returned.
-- **Most skipped**: what I kept avoiding.
-- **Unreleased demo**: what I started and never finished.
-- **Your listening personality**: one playful title for how I work, and one line that explains it.
-- **Coming up next year**: what I said I am heading for.
+- **Where my attention went**: the two or three things I spent most on.
+- **What I finished**, and **what I started and left**.
+- **What I kept avoiding.**
+- **What I kept overdoing.**
+- **What I'm good at**, judged by what I actually did.
+- **Where I said I was heading**, and how far that is from where my attention went.
+- **The pattern in one line**: a short, slightly playful title for how I work, and one line that explains it.
 
-Use the ones that have something real behind them and skip the rest. Make it funny and painfully accurate, the way a good friend would, with details only I would recognise, and use only what is really there. Say so if it is thin. If you can't see any of that, tell me, and ask instead, one at a time: what went well this year, what didn't, and what I would change. Then give me the same Wrapped from my answers.
+Be honest and specific, the way a good friend would be, with details only I would recognise. Use only what is really there, and say so if it is thin. If you can't see any of that, tell me, and ask instead, one at a time: what went well this year, what didn't, and what I would change. Then give me the same mirror from my answers.
 
 Then ask me one thing: what do I want to change or improve about that story, or would I rather work on something completely different? My answer is the thread we shape. These questions don't count toward the ten below.
 
