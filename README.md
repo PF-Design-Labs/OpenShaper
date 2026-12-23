@@ -80,7 +80,7 @@ Tick the steps as you do them. When something changed or the fog lifted, paste y
 
 ## Next: the Driver
 
-Got your foothold? [`driver.md`](driver.md) is the second piece. Paste it into a new chat together with your foothold. The Driver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
+Got your foothold? Say **"drive"** in the same chat. OpenShaper fetches [`driver.md`](driver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `driver.md` into a new chat together with your foothold. The Driver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
 
 It is version 0.1 and the name may still change.
 
