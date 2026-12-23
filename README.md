@@ -103,4 +103,4 @@ Meant for **ChatGPT**, **Claude** and **Claude Code**; **Copilot** and Gemini on
 
 ## Adapt it
 
-It's yours to copy and change. If you build on it, I'd love to see what you made.
+It's yours to copy and change, under the [MIT license](LICENSE). If you build on it, I'd love to see what you made.
