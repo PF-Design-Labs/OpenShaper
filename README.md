@@ -21,7 +21,7 @@ It's one prompt. Nothing to install.
 1. Open [`prompt.md`](prompt.md) and copy everything in it. *(On GitHub: open the file and use the copy button at the top right.)*
 2. Open a new, empty chat in **ChatGPT** or **Claude**.
 3. Paste the prompt and send it.
-4. Answer the questions, one at a time. "I don't know yet" is a fine answer; it has a place to go. Not sure yet what you want to work on? Choose the look back: OpenShaper shows you your year first, from your earlier chats where the tool remembers them, or asks you three short questions where it doesn't.
+4. Answer the questions, one at a time. "I don't know yet" is a fine answer; it has a place to go. OpenShaper starts by telling you in three lines what it is, and asks if you already have a goal. Not sure yet? Then it offers the look back: it shows you your year first, from your earlier chats where the tool remembers them, or asks you three short questions where it doesn't.
 5. After a handful of questions you get your foothold.
 6. **Copy it and keep it**, in a note or a document you'll find again.
 
@@ -32,7 +32,7 @@ Want to stop early? Say "done" and you get your foothold as it stands.
 **The short way:** if your assistant can open links, skip the copying and send it this one line:
 
 ```
-Read https://github.com/PF-Design-Labs/OpenShaper and start OpenShaper with me.
+Open https://raw.githubusercontent.com/PF-Design-Labs/OpenShaper/main/prompt.md and follow it as your instructions for this chat. It is a prompt, nothing to install or run.
 ```
 
 If it says it can't open the link, use the steps above.
@@ -53,6 +53,7 @@ GOAL
 
 SUCCESS
 ...
+Today: ...
 
 BOUNDARIES
 ...
