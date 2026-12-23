@@ -32,7 +32,7 @@ Want to stop early? Say "done" and you get your foothold as it stands.
 **The short way:** if your assistant can open links, skip the copying and send it this one line:
 
 ```
-Read https://github.com/PF-Design-Labs/shaper and start OpenShaper with me.
+Read https://github.com/PF-Design-Labs/OpenShaper and start OpenShaper with me.
 ```
 
 If it says it can't open the link, use the steps above.
@@ -73,21 +73,21 @@ After the foothold, OpenShaper asks three things:
 
 - **Do you want to see it as a picture?** Say yes and you get your foothold as a simple page: three cards and the path, ending in fog. In Claude it appears as an artifact, in ChatGPT in canvas. It only shows what's in your foothold.
 - **Do you want to share it?** See below.
-- **Do you want to try the Driver?** It explains in a few lines what the Driver is, and starts it in the same chat if you say yes.
+- **Do you want to try ShapeDriver?** It explains in a few lines what ShapeDriver is, and starts it in the same chat if you say yes.
 
 ### Coming back to it
 
 Tick the steps as you do them. When something changed or the fog lifted, paste your foothold into a new chat together with the prompt. OpenShaper asks what happened and what you learned, rebuilds the path from where you stand now, and gives it back as the next version (v2, v3).
 
-## Next: the Driver
+## Next: ShapeDriver
 
-Got your foothold? OpenShaper ends by asking if you want to try the Driver. Say yes, or say **"drive"** any time later in that chat. OpenShaper fetches [`driver.md`](driver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `driver.md` into a new chat together with your foothold. The Driver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
+Got your foothold? OpenShaper ends by asking if you want to try ShapeDriver. Say yes, or say **"drive"** any time later in that chat. OpenShaper fetches [`shapedriver.md`](shapedriver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `shapedriver.md` into a new chat together with your foothold. ShapeDriver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
 
 It is version 0.1 and the name may still change.
 
 ## Sharing with the community
 
-If you want, OpenShaper writes an anonymised version of your foothold: no names, companies, places, customers or amounts. It lists what it changed, so you can check it. You then post it yourself in [Discussions, "Show what you shaped"](https://github.com/PF-Design-Labs/shaper/discussions). You need a free GitHub account for that.
+If you want, OpenShaper writes an anonymised version of your foothold: no names, companies, places, customers or amounts. It lists what it changed, so you can check it. You then post it yourself in [Discussions, "Show what you shaped"](https://github.com/PF-Design-Labs/OpenShaper/discussions). You need a free GitHub account for that.
 
 OpenShaper never posts anything for you. **Whatever you post is public, so read it before you post.** Posts that still contain personal details are removed.
 
