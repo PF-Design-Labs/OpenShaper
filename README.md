@@ -69,10 +69,11 @@ FOG
 
 The **critical path** holds only the steps that are clear today. The **fog** is what's still open. That's not a failure; it's an honest map of what you don't know yet.
 
-After the foothold, OpenShaper asks two things:
+After the foothold, OpenShaper asks three things:
 
 - **Do you want to see it as a picture?** Say yes and you get your foothold as a simple page: three cards and the path, ending in fog. In Claude it appears as an artifact, in ChatGPT in canvas. It only shows what's in your foothold.
 - **Do you want to share it?** See below.
+- **Do you want to try the Driver?** It explains in a few lines what the Driver is, and starts it in the same chat if you say yes.
 
 ### Coming back to it
 
@@ -80,7 +81,7 @@ Tick the steps as you do them. When something changed or the fog lifted, paste y
 
 ## Next: the Driver
 
-Got your foothold? Say **"drive"** in the same chat. OpenShaper fetches [`driver.md`](driver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `driver.md` into a new chat together with your foothold. The Driver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
+Got your foothold? OpenShaper ends by asking if you want to try the Driver. Say yes, or say **"drive"** any time later in that chat. OpenShaper fetches [`driver.md`](driver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `driver.md` into a new chat together with your foothold. The Driver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
 
 It is version 0.1 and the name may still change.
 
