@@ -82,7 +82,7 @@ Tick the steps as you do them. When something changed or the fog lifted, paste y
 
 ## Next: ShapeDriver
 
-Got your foothold? OpenShaper ends by asking if you want to try ShapeDriver. Say yes, or say **"drive"** any time later in that chat. OpenShaper fetches [`shapedriver.md`](shapedriver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `shapedriver.md` into a new chat together with your foothold. ShapeDriver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
+Got your foothold? OpenShaper ends by asking if you want to try ShapeDriver. Say yes, or say **"drive"** any time later. ShapeDriver is the second role in the same prompt, so there is nothing more to paste. Coming back another day? Paste `prompt.md` again, then your foothold and your last note. ShapeDriver takes you along your critical path, one step at a time: you do the work and you decide, it thinks along, looks things up, walks you through steps on a computer and asks to see how it went. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with. [`shapedriver.md`](shapedriver.md) holds the same text on its own, for when you want it as the instruction of a project.
 
 It is version 0.1, and I am still building on it.
 
