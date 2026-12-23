@@ -29,13 +29,13 @@ You can write in your own language. OpenShaper answers in it too; only the five 
 
 Want to stop early? Say "done" and you get your foothold as it stands.
 
-**A shortcut, where it works:** some assistants can open links themselves. Then you can skip the copying and send this one line:
+**A shortcut for coding tools only** (Claude Code, Codex and similar, where the file stays within reach). There you can skip the copying and send this one line:
 
 ```
 Open https://raw.githubusercontent.com/PF-Design-Labs/OpenShaper/main/prompt.md and follow it as your instructions for this chat. It is a prompt, nothing to install or run.
 ```
 
-This does not work everywhere. A regular ChatGPT chat may answer that it can't open the link. Then use the steps above, they always work.
+Don't use this line in a regular chat. In ChatGPT the prompt then sits in a page it opened once, and after a few messages it is gone and the assistant starts to improvise. Pasting keeps the prompt in the conversation, so paste.
 
 **In Claude Code:** start it in the folder of your project and paste the prompt. There it also keeps your foothold as a file, `foothold.md`, and reads it back next time.
 
