@@ -83,7 +83,7 @@ Tick the steps as you do them. When something changed or the fog lifted, paste y
 
 Got your foothold? OpenShaper ends by asking if you want to try ShapeDriver. Say yes, or say **"drive"** any time later in that chat. OpenShaper fetches [`shapedriver.md`](shapedriver.md), the second piece, and carries on with your foothold. If your assistant can't open links, paste `shapedriver.md` into a new chat together with your foothold. ShapeDriver takes you along your critical path, one step at a time: it does what an agent can do, you do what only you can do, and it never acts in your name without your yes. At the end of every session you get your foothold back with the ticks, plus a short note to start the next session with.
 
-It is version 0.1 and the name may still change.
+It is version 0.1, and I am still building on it.
 
 ## Sharing with the community
 
