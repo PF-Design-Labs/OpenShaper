@@ -53,4 +53,6 @@ Note only: did you get a foothold you recognise as yours, where did you get stuc
 - [ ] After the foothold, OpenShaper asks where to try ShapeDriver: this chat or a new session.
 - [ ] For a new session it gives one code block with the whole foothold inside it, word for word.
 - [ ] Pasted into a new, empty session, that session names the next step, takes only that step and stays inside the boundaries.
-- [ ] On "done" it returns the foothold with the ticks and a note.
+- [ ] Before proposing how to do the step it looks things up with sources, or says it cannot search.
+- [ ] On "done" it returns the foothold in one code block, with the ticks and the "From here: fog" line, and a note.
+- [ ] No em or en dashes in the new session's output.
