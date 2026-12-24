@@ -47,3 +47,10 @@ Paste the full transcript into the file, then fill in the checklist at the top. 
 ## For the testers
 
 Note only: did you get a foothold you recognise as yours, where did you get stuck, and how long did it take.
+
+## Handover prompt
+
+- [ ] After the foothold, a second code block appears with the whole foothold inside it, word for word.
+- [ ] Pasted into a new, empty session, that session takes only the first open step and stays inside the boundaries.
+- [ ] It asks before anything that costs money, reaches other people or cannot be undone.
+- [ ] It returns the foothold with the step ticked and asks about the next one.

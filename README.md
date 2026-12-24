@@ -12,7 +12,7 @@ Then it works out the **critical path** with you: the steps that are already cle
 
 What you get is your **foothold**: the next solid place to stand, written down. OpenShaper doesn't do the work. The foothold is what you give every agent that works on your goal later.
 
-OpenShaper is the giveaway of episode 1 of the series. In the next episode you hand your foothold to your first agent. It is the open, personal version of the Shaper I use myself and with companies, and I'm still building on it.
+OpenShaper is the giveaway of episode 1 of the series. It ends with a handover prompt: paste it into a new session and that session takes the first step on your path. The next episode goes deeper into handing work to agents. It is the open, personal version of the Shaper I use myself and with companies, and I'm still building on it.
 
 ## How to use it
 

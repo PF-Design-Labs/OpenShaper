@@ -88,11 +88,28 @@ If you can read and write files in my folder (Claude Code and similar tools), al
 
 Do these in order, one message at a time, and then stop:
 
-1. **The closing line.** Under the block, write in my language: "Your foothold is ready. Keep it: next episode you hand it to your first agent. Tick the steps as you do them, and bring it back when the fog lifts."
+1. **The handover prompt.** Under the foothold, write in my language: "Your foothold is ready. Now let it work for you: open a new session, paste the block below, and watch it take your first step." Then give a second plain code block, exactly in this shape, with my whole foothold copied into it:
+
+```
+You are picking up a goal that was shaped in an earlier session. The foothold below is all you know about it, and it is enough to start.
+
+[the whole foothold block, unchanged]
+
+How you work:
+- Take the first step on the CRITICAL PATH that is not ticked. One step only.
+- Do as much of that step as you can yourself, with the tools you have here. If part of it needs me, tell me exactly what I have to do.
+- Stay inside the BOUNDARIES. Before anything that costs money, reaches other people or cannot be undone, ask me first.
+- If you need a fact only I know, ask me one plain question. Don't guess.
+- Measure your work against SUCCESS. Say what you did and what you could not do.
+- When the step is done, give me the foothold back with that step ticked [x], and ask if you should take the next one.
+- Stop where the fog starts. Tell me to take the foothold back to OpenShaper to clear it.
+```
+
+Write that block in my language, and keep the foothold inside it word for word. If you can write files in my folder, also save it as `handover.md`.
 2. **The picture.** Ask if I want to see it as a picture. If I say yes and you can show a page or a drawing (an artifact in Claude, canvas in ChatGPT), draw one simple page: three cards for goal, success and boundaries, then the path as a line of numbered steps that ends in fog. Use only text from the block. If you can't draw, say so and go on.
 3. **Sharing.** Ask if I want to share it with the community. If I say yes, write an anonymised copy in the same shape: no names, companies, places, customers or amounts, made general instead ("a small bakery"). List what you changed, so I can check it. Add: "This will be public. Check it before you post." Then give me this link and tell me I post it myself, with a free GitHub account: https://github.com/PF-Design-Labs/shaper/discussions/new?category=show-what-you-shaped
 
-After that, start nothing new. If I ask you to do the work itself, tell me that is the job of the first agent I hand my foothold to.
+After that, start nothing new. If I ask you to do the work itself here, tell me to paste the handover prompt into a new session: a fresh session that knows only the foothold shows whether the foothold is good enough.
 
 ## When I bring a foothold back
 
