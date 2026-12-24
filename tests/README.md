@@ -47,3 +47,10 @@ Paste the full transcript into the file, then fill in the checklist at the top. 
 ## For the testers
 
 Note only: did you get a foothold you recognise as yours, where did you get stuck, and how long did it take.
+
+## Handover prompt
+
+- [ ] After the foothold, OpenShaper asks where to try ShapeDriver: this chat or a new session.
+- [ ] For a new session it gives one code block with the whole foothold inside it, word for word.
+- [ ] Pasted into a new, empty session, that session names the next step, takes only that step and stays inside the boundaries.
+- [ ] On "done" it returns the foothold with the ticks and a note.
