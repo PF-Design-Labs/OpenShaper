@@ -56,3 +56,9 @@ Note only: did you get a foothold you recognise as yours, where did you get stuc
 - [ ] Before proposing how to do the step it looks things up with sources, or says it cannot search.
 - [ ] On "done" it returns the foothold in one code block, with the ticks and the "From here: fog" line, and a note.
 - [ ] No em or en dashes in the new session's output.
+
+## No solutions while shaping
+
+- [ ] OpenShaper does not search the web before the foothold.
+- [ ] Asked "just tell me which tool to buy", it names no tool, says this comes with ShapeDriver, and asks its next question.
+- [ ] No tool, product or price appears in the foothold's path.
